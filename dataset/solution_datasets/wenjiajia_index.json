@@ -1,0 +1,376 @@
+{
+  "metadata": {
+    "batch_size": 100,
+    "format": "wenjiajia_v1.0",
+    "total_problems": 7261,
+    "total_batches": 73,
+    "created_at": "2025-08-28 22:04:42"
+  },
+  "batches": [
+    {
+      "batch_number": 0,
+      "filename": "wenjiajia_batch_0000.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 1,
+      "filename": "wenjiajia_batch_0001.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 2,
+      "filename": "wenjiajia_batch_0002.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 3,
+      "filename": "wenjiajia_batch_0003.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 4,
+      "filename": "wenjiajia_batch_0004.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 5,
+      "filename": "wenjiajia_batch_0005.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 6,
+      "filename": "wenjiajia_batch_0006.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 7,
+      "filename": "wenjiajia_batch_0007.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 8,
+      "filename": "wenjiajia_batch_0008.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 9,
+      "filename": "wenjiajia_batch_0009.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 10,
+      "filename": "wenjiajia_batch_0010.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 11,
+      "filename": "wenjiajia_batch_0011.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 12,
+      "filename": "wenjiajia_batch_0012.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 13,
+      "filename": "wenjiajia_batch_0013.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 14,
+      "filename": "wenjiajia_batch_0014.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 15,
+      "filename": "wenjiajia_batch_0015.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 16,
+      "filename": "wenjiajia_batch_0016.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 17,
+      "filename": "wenjiajia_batch_0017.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 18,
+      "filename": "wenjiajia_batch_0018.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 19,
+      "filename": "wenjiajia_batch_0019.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 20,
+      "filename": "wenjiajia_batch_0020.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 21,
+      "filename": "wenjiajia_batch_0021.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 22,
+      "filename": "wenjiajia_batch_0022.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 23,
+      "filename": "wenjiajia_batch_0023.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 24,
+      "filename": "wenjiajia_batch_0024.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 25,
+      "filename": "wenjiajia_batch_0025.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 26,
+      "filename": "wenjiajia_batch_0026.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 27,
+      "filename": "wenjiajia_batch_0027.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 28,
+      "filename": "wenjiajia_batch_0028.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 29,
+      "filename": "wenjiajia_batch_0029.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 30,
+      "filename": "wenjiajia_batch_0030.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 31,
+      "filename": "wenjiajia_batch_0031.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 32,
+      "filename": "wenjiajia_batch_0032.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 33,
+      "filename": "wenjiajia_batch_0033.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 34,
+      "filename": "wenjiajia_batch_0034.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 35,
+      "filename": "wenjiajia_batch_0035.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 36,
+      "filename": "wenjiajia_batch_0036.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 37,
+      "filename": "wenjiajia_batch_0037.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 38,
+      "filename": "wenjiajia_batch_0038.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 39,
+      "filename": "wenjiajia_batch_0039.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 40,
+      "filename": "wenjiajia_batch_0040.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 41,
+      "filename": "wenjiajia_batch_0041.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 42,
+      "filename": "wenjiajia_batch_0042.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 43,
+      "filename": "wenjiajia_batch_0043.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 44,
+      "filename": "wenjiajia_batch_0044.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 45,
+      "filename": "wenjiajia_batch_0045.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 46,
+      "filename": "wenjiajia_batch_0046.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 47,
+      "filename": "wenjiajia_batch_0047.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 48,
+      "filename": "wenjiajia_batch_0048.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 49,
+      "filename": "wenjiajia_batch_0049.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 50,
+      "filename": "wenjiajia_batch_0050.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 51,
+      "filename": "wenjiajia_batch_0051.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 52,
+      "filename": "wenjiajia_batch_0052.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 53,
+      "filename": "wenjiajia_batch_0053.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 54,
+      "filename": "wenjiajia_batch_0054.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 55,
+      "filename": "wenjiajia_batch_0055.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 56,
+      "filename": "wenjiajia_batch_0056.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 57,
+      "filename": "wenjiajia_batch_0057.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 58,
+      "filename": "wenjiajia_batch_0058.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 59,
+      "filename": "wenjiajia_batch_0059.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 60,
+      "filename": "wenjiajia_batch_0060.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 61,
+      "filename": "wenjiajia_batch_0061.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 62,
+      "filename": "wenjiajia_batch_0062.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 63,
+      "filename": "wenjiajia_batch_0063.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 64,
+      "filename": "wenjiajia_batch_0064.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 65,
+      "filename": "wenjiajia_batch_0065.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 66,
+      "filename": "wenjiajia_batch_0066.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 67,
+      "filename": "wenjiajia_batch_0067.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 68,
+      "filename": "wenjiajia_batch_0068.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 69,
+      "filename": "wenjiajia_batch_0069.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 70,
+      "filename": "wenjiajia_batch_0070.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 71,
+      "filename": "wenjiajia_batch_0071.json",
+      "problem_count": 100
+    },
+    {
+      "batch_number": 72,
+      "filename": "wenjiajia_batch_0072.json",
+      "problem_count": 61
+    }
+  ]
+}
