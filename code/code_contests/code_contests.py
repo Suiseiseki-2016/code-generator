@@ -59,8 +59,11 @@ for file_path in glob.glob('./dataset/processed_solutions_batch_*.json'):
                 if "correct_submissions" in item and item["correct_submissions"]:
                     if "code_files" not in problem:
                         problem["code_files"] = {}
-                    problem["code_files"]["standard_solution"] = item["correct_submissions"][0],
-                    print(f"Added standard_solution for problem {problem_id}: {item["correct_submissions"][0]}")
+                    for solution in item["correct_submissions"]:
+                        if solution.get("language") == "cpp":
+                            problem["code_files"]["standard_solution"] = solution
+                            print(f"Added standard_solution for problem {problem_id}: {solution}")
+                            break
                 
                 # Add generator_cmd if available
                 if "generator_cmd" in item and item["generator_cmd"]:
