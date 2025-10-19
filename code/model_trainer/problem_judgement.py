@@ -86,6 +86,51 @@ def problem_judge(problem_data: Dict[str, Any], usr_code: str) -> JudgementResul
         # 所有测试用例都通过
         return "Right"
 
+def calculate_reward(
+    problem_data: Dict[str, Any],
+    usr_code: str,
+    time_weight: float = 0.3,
+    length_weight: float = 0.1
+) -> Tuple[float, Dict[str, float]]:
+    """
+    计算PPO训练的奖励值
+    
+    Args:
+        problem_data: 问题数据
+        usr_code: 生成的代码
+        time_weight: 运行时间奖励权重
+        length_weight: 代码长度奖励权重
+        
+    Returns:
+        (总奖励, 奖励分量字典)
+    """
+    # 初始判题
+    result = problem_judge(problem_data, usr_code)
+    base_reward = 1.0 if result == "Right" else -1.0
+    
+    # 运行时间测量
+    start_time = time.time()
+    _ = problem_judge(problem_data, usr_code)  # 二次执行以测量时间
+    exec_time = time.time() - start_time
+    
+    # 代码长度惩罚
+    code_length = len(usr_code)
+    
+    # 标准化奖励分量
+    time_norm = max(0, 1 - exec_time / 10)  # 假设10秒为最大合理时间
+    length_norm = max(0, 1 - code_length / 5000)  # 假设5000字符为最大合理长度
+    
+    # 组合奖励
+    reward_components = {
+        "correctness": base_reward,
+        "time": time_weight * time_norm,
+        "length": length_weight * length_norm
+    }
+    total_reward = sum(reward_components.values())
+    
+    return total_reward, reward_components
+
+
 
 if __name__ == "__main__":
     # 示例用法
