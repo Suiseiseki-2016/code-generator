@@ -13,6 +13,6 @@ dependencies = [
     "python-dotenv>=1.1.1",
     "torch>=2.8.0",
     "transformers>=4.56.1",
-    "trl>=0.23.0",
+    "trl>=0.24.0",
     "vllm>=0.10.2",
 ]
